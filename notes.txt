@@ -1,1 +1,3 @@
 did you know Devops is a culture of automation
+yes or no
+what do you think
